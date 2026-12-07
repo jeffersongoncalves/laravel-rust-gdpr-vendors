@@ -2,6 +2,10 @@
 
 # Laravel Rust GDPR Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gdpr-vendors?style=flat-square)](LICENSE.md)
+
 A register of the third parties you share personal data with, for the EU General Data Protection Regulation (GDPR), for [Laravel for Rust](https://laravel.com/rust).
 
 Rust port of [jeffersongoncalves/laravel-gdpr-vendors](https://github.com/jeffersongoncalves/laravel-gdpr-vendors).
