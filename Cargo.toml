@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-gdpr-vendors"
+name = "jeffersongoncalves-laravel-rust-gdpr-vendors"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "GDPR vendor register for Laravel for Rust: processors and Art. 28
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors"
 keywords = ["laravel", "gdpr", "privacy", "compliance", "vendors"]
+
+[lib]
+name = "laravel_rust_gdpr_vendors"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
