@@ -28,7 +28,7 @@ Each vendor then tells you what it still owes.
 
 ```toml
 [dependencies]
-laravel-rust-gdpr-vendors = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors" }
+laravel-rust-gdpr-vendors = "0.1"
 ```
 
 ```rust
